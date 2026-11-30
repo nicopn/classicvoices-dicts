@@ -574,3 +574,4 @@ keycard	~~ki%kArd~~	0	2
 Nason	~~neIs@n~~	0	2
 takedown	~~"teIk%daUn~~	0	2
 \bfacepalm	~~"feIs%pAm~~	0	1
+\breconnect(s|ed|ing)\b	~~%rik@"nEkt~~\1	0	1
