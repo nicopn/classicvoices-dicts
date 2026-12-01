@@ -575,3 +575,4 @@ takedown	~~"teIk%daUn~~	0	2
 \bfacepalm	~~"feIs%pAm~~	0	1
 \breconnect(s|ed|ing)\b	~~%rik@"nEkt~~\1	0	1
 nas	~~n{s~~	0	2
+\bunfriend(ing|ed)?\b	~~Vnn"frEnd~~\1	0	1
