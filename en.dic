@@ -577,3 +577,5 @@ takedown	~~"teIk%daUn~~	0	2
 nas	~~n{s~~	0	2
 \bunfriend(ing|ed)?\b	~~Vnn"frEnd~~\1	0	1
 appleinsider	~~"{pl=InsaId3`~~	0	2
+DOMINO'S	Dominos	1	2
+cyber	~~saIb3`~~	0	2
