@@ -200,7 +200,7 @@ alexa	~~@"lEks@~~	0	2
 \bmusthave	~~"mVst%h{v~~	0	2
 sabrina	~~s@"br\in@~~	0	2
 \bwebinar	~~"wEbI%nAr\~~	0	1
-of use	of ~~"ju.s~~	0	2
+of use	of ~~"jus~~	0	2
 \b[tc][zs]ar	~~"zAr\~~	0	1
 boob(y|ies)	~~"bub~~\1	0	1
 unassigned	~~%Vn@"saInd~~	0	2
@@ -555,7 +555,7 @@ cotangent	~~%koU"t{ndZ@nt~~	0	2
 \bmotherboard	~~"mVD@`%bOrd~~	0	1
 \bthermochemi(stry|cal)\b	~~%T3mo"kEmI~~\1	0	1
 horsepower	~~"hOrs%paU@`~~	0	2
-hostname	~~"hoUst%nem~~	0	2
+hostname	~~"hoUst%neIm~~	0	2
 gnu	~~g@"nu~~	0	2
 wikidata	~~"wIki%deIt@~~	0	2
 antinoise	~~"{nti%noIz~~	0	2
@@ -569,14 +569,32 @@ unary	~~"jun@ri~~	0	2
 \bhotspot(s?)	~~"hQt%spQt~~\1	0	1
 bryanah	~~bri"an@~~	0	2
 redoing	~~.%ri."du.IN~~	0	2
-keycard	~~ki%kArd~~	0	2
 Nason	~~neIs@n~~	0	2
 takedown	~~"teIk%daUn~~	0	2
 \bfacepalm	~~"feIs%pAm~~	0	1
 \breconnect(s|ed|ing)\b	~~%rik@"nEkt~~\1	0	1
 nas	~~n{s~~	0	2
-\bunfriend(ing|ed)?\b	~~Vnn"frEnd~~\1	0	1
 appleinsider	~~"{pl=InsaId3`~~	0	2
 DOMINO'S	Dominos	1	2
 cyber	~~saIb3`~~	0	2
 launchbar	~~"lOntSbAr~~	0	2
+hivemind	~~"haIv%maInd~~	0	2
+\bkeycard(s?)	~~"ki%kArd~~\1	0	1
+colada	~~k@"lAd@~~	0	2
+\breestablish	~~.%ri.I."st{.blIS~~	0	1
+\breenslave	~~.%ri.In."sleIv~~	0	1
+gravesite	~~"greIv%saIt~~	0	2
+\bcompulsive	~~k@m"pVlsIv~~	0	1
+lawnmower	~~"lOn%moU3`~~	0	2
+\bwerewol(f|ves)\b	~~"wEr%wUl(f|vz)~~	0	1
+\bcofound	~~"ko%faUnd~~	0	1
+Binder	~~"baInd3`~~	1	2
+\bcaveat(s)?\b	~~"k{viAt~~\1	0	1
+\bunfriend(s|ing|ed)?\b	~~Vn"frEnd~~\1	0	1
+nachos	~~"nAtSoUz~~	0	2
+\b(appliqu|attach|blas|caf|canap|clich|communiqu|consomm|coup|dcollet|dgag|fianc|flamb|frapp|glac|lam|macram|manqu|matine|nglig|outr|pass|p[âa]t|pli|prot[eé]g|pure|resum|risqu|saut|sance|souffl|touch)é	\1e	0	1
+\bwavefront(s?)\b	~~"weIv%frVnt~~\1	0	1
+\bwavetable(s?)\b	~~".weIv.%teI.b@l~~\1	0	1
+\bwast(e[dr])\b	~~"weIst~~\1	0	1
+generality	~~dZEn@r"{lIti~~	0	2
+autopilot	~~"OtoU%paIl@t~~	0	2
