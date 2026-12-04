@@ -1,0 +1,3 @@
+\b(pl|gr)ant(s|ed|ing)\b	\1~~"Ant~~\2	0	0
+\btransplant	~~"tr{ns%plAnt~~	0	1
+counterexample	~~"kaUnt@`@g%zAmpl=~~	0	2
