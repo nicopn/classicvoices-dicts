@@ -17,14 +17,16 @@ The dictionary files in this repo are similar in syntax to those of NVDA. Each l
 - **Case-sensitive** determines whether capitalization must be exact for the pattern to trigger, where `0` means that capitalization doesn't matter and `1` means that it does.
 - **Type** determines how to interpret the pattern field:
   - `0`: Match anywhere in the text.
-  - `1`: Only match if the pattern is a whole word. Word boundaries work like `\b` in regular expressions, where word characters are letters (`a-zA-Z`), digits (`0-9`), and underscores (`_`).
-  - `2`: Interpret the pattern and replacement as regular expressions. Patterns match anywhere in the text by default, just like Python's `re` module. The replacement supports capture group references such as `\1`. The case-sensitive field also applies to regular expression matching.
+  - `1`: Interpret the pattern and replacement as regular expressions. Patterns match anywhere in the text by default, just like Python's `re` module. The replacement supports capture group references such as `\1`. The case-sensitive field also applies to regular expression matching.
+  - `2`: Only match if the pattern is a whole word. Word boundaries work like `\b` in regular expressions, where word characters are letters in any Unicode script, digits in any unicode script, and underscores (`_`).
 
 ## Phonemes
 
 Phonemes can be typed in the replacement field, wrapped in double tildes, `~~like this~~`. These dictionaries use X-SAMPA as their phonetic representation; consult [the Wikipedia article on X-SAMPA](https://en.wikipedia.org/wiki/X-SAMPA#Notation) or the files in `./phonemes` for a reference.
 
 When a dictionary entry matches within a word and its replacement contains at least one phoneme sequence, the replacement is spliced together with any unmatched portions of the original word. Both the prefix and suffix can be preserved this way. The unmatched portions are also converted to phonemes as part of the resulting word, but aren't processed by any additional dictionary entries. This makes it possible to define pronunciation rules for multiple word forms using a single dictionary entry.
+
+If you defined a regex in your pattern field that matches multiple things by way of alternation (`|`), you can add a set of parenthesized phonemes with pipes in between  like `(wVn|tu|Tri)`. Each set of these corresponds to one capturing group from the  pattern regex in the order they were written, and each pipe is one alternative from that group. This lets you define word forms through the `|` metacharacter and change your phonemes depending on what form matched.
 
 ## Phoneme Writing Conventions
 
