@@ -4,7 +4,7 @@ This is the official collection of pronunciation fixes for [Classic Voices](http
 
 ## Folder structure
 
-At the root of this repo are several `.dic` files named by language codes. Classic Voices combines entries from the most general language code to the most specific, such that entries in, for instance, `en-us.dic` only apply to American English voices and either add to or override those found in `en.dic`. This allows regional dictionaries to build upon the general language dictionary without having to duplicate its entries.
+At the root of this repo are several `.dic` files named by language codes. Classic Voices combines entries from the most general language code to the most specific, such that entries in, for instance, `en-us.dic` only apply to American English voices and either add to or override those found in `en.dic`. Entries are overwritten this way if both their pattern and type match. This allows regional dictionaries to build upon the general language dictionary without having to duplicate its entries. The exception to this is `macintalk.dic` which only applies to the Macintalk voices hosted on Apple builds of Classic Voices, since its pronunciation rules are different.
 
 The `phonemes` subfolder contains a list of phonemes for every language, along with example words that use them. This is what the Insert Phoneme dialog in the Classic Voices dictionary editor uses, and also serves as a reference for those looking to type phonemes by hand.
 
