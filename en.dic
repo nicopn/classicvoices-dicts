@@ -206,7 +206,7 @@ crayon	~~"kr\eIQn~~	0	2
 netnewswire	Net News Wire	0	2
 en-au	en A-U	0	2
 applevis	Apple Viz	0	2
-fastsmrw	Fast SMRW,	0	2
+fastsmrw	Fast SMRW	0	2
 gobin	~~"goUbIn~~	0	2
 debian	~~"dEbi@n~~	0	2
 chatgpt	Chat GPT	0	2
@@ -589,7 +589,7 @@ enclave	~~"Qn.kleIv~~	0	2
 photorealistic	~~%foUtoU%ri@"lIstIk~~	0	2
 gauss	~~"gaUs~~	0	2
 gaussian	~~"gaUsi@n~~	0	2
-tmux	~~"ti%mVks~~\	0	2
+tmux	~~"ti%mVks~~	0	2
 sizeof	~~"saIz%Qv~~	0	2
 \b(pl|gr)ant(s|ed|ing)\b	\1~~"{nt~~\2	0	1
 scenic	~~"sinIk~~	0	2
@@ -600,7 +600,7 @@ lofi	~~"loU%faI~~	0	2
 firmware	~~"f3m%wEr~~	0	2
 \bunironic(ally)?\b	~~%VnaI"rQnIk~~\1	0	1
 kirsten	~~."kI@`.st@n~~	0	2
-cloudflare	~~"claUd%flEr~~	0	2
+cloudflare	~~"klaUd%flEr~~	0	2
 unsigned	~~Vn"saInd~~	0	2
 organiser	~~"Org@naIz3~~	0	2
 spaceflight	~~"speIs%flaIt~~	0	2
@@ -669,3 +669,31 @@ hvac	HVAC	1	2
 Engadget	~~EN"g{dZIt~~	0	2
 \blive(?=[ -]activit)	~~laIv~~	0	1
 incognito	~~%InkQg"nitoU~~	0	2
+submenus	~~"sVb%mEnjuz~~	0	2
+gitignore	~~"gItIg%nOr~~	0	2
+postalveolar	~~%poUst{l"vi@l@r~~	0	2
+piezo	~~pi"eIzoU~~	0	2
+piezoelectric	~~pi%eIzoU@"lEktrIk~~	0	2
+\bdevoic(e[ds]?|ing)\b	~~di"voIs~~\1	0	1
+\bgoldmine(s?)\b	~~"goUld%maIn~~\1	0	1
+\bforeignism(s?)\b	~~"fOr@nIz@m~~\1	0	1
+\bnativiz(e[sd]?|ing)	~~"neItIvaIz~~\1	0	1
+nativization	~~%neItIvaI"zeIS@n~~	0	2
+und	~~%Und~~	0	2
+auf	~~%aUf~~	0	2
+wiedersehen	~~"vid@r%zeI@n~~	0	2
+schweiz	~~"SvaIts~~	0	2
+deutschland	~~"doItSl{nd~~	0	2
+\bmetacharacter(s?)\b	~~"met@%k{r@kt@r~~\1	0	1
+\bsublicens(e[sd]?|ing|able)\b	~~%sVb"laIs@ns~~\1	0	1
+merchantability	~~%m3tS@nt@"bIlIti~~	0	2
+covid	~~"koU%vId~~	0	2
+coronavirus	~~k@r"oUn@%vaIr@s~~	0	2
+gmail	~~"dZi%meIl~~	0	2
+nmap	~~"En%m{p~~	0	2
+librewolf	~~"libr@%wUlf~~	0	2
+\bdeselect(s|ed|ing)?\b	~~dis@"lEkt~~\1	0	1
+rimshot	~~"rIm%SQt~~	0	2
+\bbreakbeat(s?)\b	~~"breIk%bit~~\1	0	1
+gameboy	~~"geIm%boI~~	0	2
+\busecase(s?)\b	~~"jus%keIs~~\1	0	1
