@@ -697,3 +697,4 @@ rimshot	~~"rIm%SQt~~	0	2
 \bbreakbeat(s?)\b	~~"breIk%bit~~\1	0	1
 gameboy	~~"geIm%boI~~	0	2
 \busecase(s?)\b	~~"jus%keIs~~\1	0	1
+\breconfigur(e[ds]?|ing)\b	~~%rik@N"fIgj@r~~\1	0	1
