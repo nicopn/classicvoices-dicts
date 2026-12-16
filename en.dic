@@ -612,7 +612,7 @@ clothed	~~"kloUDd~~	0	2
 \b(un)?relatedly\b	\1~~rI"leItIdli~~	0	1
 \b(un)?reasonable(ness)?	\1~~"riz@n@bl=~~\2	0	1
 hifi	~~"haI%faI~~	0	2
-mutherfucking	~~mVD3`%fVkIN~~	0	2
+mutherfucking	~~mVD3`%fVkIn~~	0	2
 \bsubagent(s)?\b	~~"sVb%eIdZ@nt~~\1	0	1
 \bsubfolder(s)?\b	~~"sVb%foUld@r~~\1	0	1
 taskbar	~~"t{sk%bAr~~	0	2
@@ -698,3 +698,4 @@ rimshot	~~"rIm%SQt~~	0	2
 gameboy	~~"geIm%boI~~	0	2
 \busecase(s?)\b	~~"jus%keIs~~\1	0	1
 \breconfigur(e[ds]?|ing)\b	~~%rik@N"fIgj@r~~\1	0	1
+honoured	~~Qn@rd~~	0	2
