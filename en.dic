@@ -744,3 +744,7 @@ personas	~~p@r"soUn@z~~	0	2
 \bautoselect(s|ed|ing)\b	~~%OtoUs@"lEkt~~\1	0	1
 refundable	~~rIf"Vnd%@bl=~~	0	2
 \bchargeback(s?)\b	~~"tSArdZ%b{k~~\1	0	1
+nother	~~"nVD@r~~	0	2
+spacetime	~~"speIs%taIm~~	0	2
+coworker	~~"koU%w3k@r~~	0	2
+cowork	~~"koU%w3k~~	0	2
