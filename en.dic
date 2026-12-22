@@ -753,3 +753,6 @@ noblezada	~~noUbl@"zad@~~	0	2
 kubernetes	~~"kub@rnEtiz~~	0	2
 carried	~~"k{rid~~	0	2
 disambiguation	~~dIs%{mbIgju"eIS@n~~	0	2
+\bpopstar(s?)\b	~~"pQp%stAr~~\1	0	1
+\buint(s?)\b	~~"ju%Int~~\1	0	1
+parentheses	~~p@"rEnT@siz~~	0	2
